@@ -1,0 +1,31 @@
+{
+	"folders": [
+		{
+			"path": "core"
+		},
+		{
+			"path": "robot"
+		}
+	],
+	"settings": {
+		"java.configuration.updateBuildConfiguration": "automatic",
+		"java.codeGeneration.useBlocks": true,
+		"java.import.gradle.version": "8.11"
+	},
+	"launch": {
+		"configurations": [
+			{
+				"type": "wpilib",
+				"name": "WPILib Desktop Debug",
+				"request": "launch",
+				"desktop": true,
+			},
+			{
+				"type": "wpilib",
+				"name": "WPILib roboRIO Debug",
+				"request": "launch",
+				"desktop": false,
+			}
+		]
+	}
+}
